@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gente Grande - Filme</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f4;
+      color: #333;
+    }
+    header {
+      background-color: #333;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background-color: #444;
+      padding: 10px;
+      text-align: center;
+    }
+    nav ul {
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+    }
+    nav ul li {
+      display: inline;
+      margin: 0 15px;
+    }
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+    }
+    main {
+      padding: 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+      background-color: white;
+    }
+    h1, h2, h3 {
+      color: #444;
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+    ul {
+      padding: 0;
+      list-style-type: none;
+    }
+    ul li {
+      display: flex;
+      align-items: center;
+      margin-bottom: 15px;
+    }
+    ul li img {
+      border-radius: 50%;
+      margin-right: 15px;
+    }
+    form {
+      background-color: #f9f9f9;
+      padding: 20px;
+      border-radius: 8px;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    button {
+      padding: 10px 20px;
+      background-color: #333;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #555;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Página: index.html - Home -->
+<header>
+  <h1>Gente Grande</h1>
+</header>
+<nav>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="sinopse.html">Sinopse</a></li>
+    <li><a href="elenco.html">Elenco</a></li>
+    <li><a href="historia.html">Dados Históricos</a></li>
+    <li><a href="contato.html">Contato</a></li>
+  </ul>
+</nav>
+<main>
+  <h2>Bem-vindo ao filme Gente Grande</h2>
+  <img src="https://media.themoviedb.org/t/p/w600_and_h900_bestv2/iTMnXrPfC1rmom6a9q4hy6YSJWG.jpg" alt="Pôster de Gente Grande">
+  <p><strong>Gente Grande</strong> é uma comédia de 2010 que segue a história de um grupo de amigos que se reúne para celebrar a vida após a morte de seu treinador de basquete da infância. O filme conta com grandes nomes como Adam Sandler, Kevin James, Chris Rock, David Spade e Rob Schneider.</p>
+</main>
+
+<!-- Página: sinopse.html -->
+<header>
+  <h1>Sinopse - Gente Grande</h1>
+</header>
+<nav>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="sinopse.html">Sinopse</a></li>
+    <li><a href="elenco.html">Elenco</a></li>
+    <li><a href="historia.html">Dados Históricos</a></li>
+    <li><a href="contato.html">Contato</a></li>
+  </ul>
+</nav>
+<main>
+  <h2>Sinopse</h2>
+  <p><strong>Gente Grande</strong> conta a história de um grupo de amigos que, após a morte do treinador de basquete de sua infância, se reúnem para passar um fim de semana juntos, relembrando os bons tempos e aprendendo a lidar com a vida adulta.</p>
+  <p>O filme mistura comédia e temas de amizade, responsabilidade e o valor de se manter jovem no coração, mesmo quando a vida adulta exige maturidade.</p>
+  <h3>Gênero:</h3>
+  <p>Comédia</p>
+  <h3>Duração:</h3>
+  <p>102 minutos</p>
+  <h3>Classificação:</h3>
+  <p>12 anos</p>
+</main>
+
+<!-- Página: elenco.html -->
+<header>
+  <h1>Elenco - Gente Grande</h1>
+</header>
+<nav>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="sinopse.html">Sinopse</a></li>
+    <li><a href="elenco.html">Elenco</a></li>
+    <li><a href="historia.html">Dados Históricos</a></li>
+    <li><a href="contato.html">Contato</a></li>
+  </ul>
+</nav>
+<main>
+  <h2>Principais Atores:</h2>
+  <ul>
+    <li>
+      <img src="https://media.themoviedb.org/t/p/w600_and_h900_bestv2/iTMnXrPfC1rmom6a9q4hy6YSJWG.jpg" alt="Adam Sandler" width="100">
+      <strong>Adam Sandler</strong> como Lenny Feder
+    </li>
+    <li>
+      <img src="https://media.themoviedb.org/t/p/w600_and_h900_bestv2/3WPW5duZyQcjveefxwLULgIyhM0.jpg" alt="Kevin James" width="100">
+      <strong>Kevin James</strong> como Eric Lamonsoff
+    </li>
+    <li>
+      <img src="https://media.themoviedb.org/t/p/w600_and_h900_bestv2/cqI8yQ00GNDV3PAAz5UeLj7vOX0.jpg" alt="Chris Rock" width="100">
+      <strong>Chris Rock</strong> como Kurt McKenzie
+    </li>
+    <li>
+      <img src="https://media.themoviedb.org/t/p/w600_and_h900_bestv2/8tv638lAMLmYh8bSLICqPzbW3tv.jpg" alt="David Spade" width="100">
+      <strong>David Spade</strong> como Marcus Higgins
+    </li>
+    <li>
+      <img src="https://media.themoviedb.org/t/p/w600_and_h900_bestv2/kVHNFDOGDrC3LjDyYf5RaCd6auK.jpg" alt="Rob Schneider" width="100">
+      <strong>Rob Schneider</strong> como Rob
+    </li>
+  </ul>
+</main>
+
+<!-- Página: historia.html -->
+<header>
+  <h1>Dados Históricos - Gente Grande</h1>
+</header>
+<nav>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="sinopse.html">Sinopse</a></li>
+    <li><a href="elenco.html">Elenco</a></li>
+    <li><a href="historia.html">Dados Históricos</a></li>
+    <li><a href="contato.html">Contato</a></li>
+  </ul>
+</nav>
+<main>
+  <h2>Dados Históricos</h2>
+  <p><strong>Gente Grande</strong> foi lançado em 2010 e dirigido por Dennis Dugan. O filme foi produzido por Adam Sandler e estrelado por ele e outros comediantes conhecidos. O filme faz parte de uma série de comédias produzidas por Sandler, conhecidas por seu estilo irreverente e humor familiar.</p>
+  <h3>Ano de Lançamento:</h3>
+  <p>2010</p>
+  <h3>Direção:</h3>
+  <p>Dennis Dugan</p>
+  <h3>Premiações:</h3>
+  <p>O filme não ganhou grandes prêmios, mas foi bem recebido nas bilheteiras e se tornou um clássico de comédia leve.</p>
+  <h3>Curiosidades:</h3>
+  <ul>
+    <li>A maioria das cenas de "Gente Grande" foi filmada em locações reais de Massachusetts.</li>
+    <li>Os atores principais, incluindo Adam Sandler, Kevin James e Chris Rock, são amigos de longa data.</li>
+    <li>O filme tem uma sequência lançada em 2013, chamada "Gente Grande 2".</li>
+  </ul>
+</main>
+
+<!-- Página: contato.html -->
+<header>
+  <h1>Contato - Gente Grande</h1>
+</header>
+<nav>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="sinopse.html">Sinopse</a></li>
+    <li><a href="elenco.html">Elenco</a></li>
+    <li><a href="historia.html">Dados Históricos</a></li>
+    <li><a href="contato.html">Contato</a></li>
+  </ul>
+</nav>
+<main>
+  <h2>Entre em Contato</h2>
+  <form action="#" method="POST">
+    <label for="nome">Nome:</label>
+    <input type="text" id="nome" name="nome" required>
+    <label for="sobrenome">Sobrenome:</label>
+    <input type="text" id="sobrenome" name="sobrenome" required>
+    <label for="cep">CEP:</label>
+    <input type="text" id="cep" name="cep" required>
+    <label for="endereco">Endereço:</label>
+    <input type="text" id="endereco" name="endereco" required>
+    <label for="cidade">Cidade:</label>
+    <input type="text" id="cidade" name="cidade" required>
+    <label for="bairro">Bairro:</label>
+    <input type="text" id="bairro" name="bairro" required>
+    <label for="whatsapp">Whatsapp:</label>
+    <input type="text" id="whatsapp" name="whatsapp" required>
+    <label for="instagram">Instagram:</label>
+    <input type="text" id="instagram" name="instagram" required>
+    <label for="mensagem">Mensagem:</label>
+    <textarea id="mensagem" name="mensagem" rows="4" required></textarea>
+    <button type="submit">Enviar</button>
+  </form>
+</main>
+
+</body>
+</html>
